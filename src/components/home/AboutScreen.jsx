@@ -101,7 +101,7 @@ const AboutScreen = () => {
                 <dd>
                   <CountUp to={projects.length} />
                 </dd>
-                <dt>Projects shipped</dt>
+                <dt>Selected Projects shipped</dt>
               </div>
               <div data-rise>
                 <dd>
@@ -115,7 +115,13 @@ const AboutScreen = () => {
               tutor, so I am as comfortable planning a release with founders as
               I am writing the code.
             </p>
-            <a href={site.cv} target="_blank" rel="noopener noreferrer" className="btn" data-rise>
+            <a
+              href={site.cv}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn"
+              data-rise
+            >
               View resume <HiArrowUpRight aria-hidden="true" />
             </a>
           </div>

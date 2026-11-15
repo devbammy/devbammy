@@ -28,7 +28,7 @@
 import Dashboard from '../dashboard.png';
 import Anivad from '../anivad.png';
 import Linafri from '../linafri.png';
-import Rydexo from '../rydexo.png';
+import Rydexo from '../linafri.png';
 import Ufeja from '../ufeja.png';
 import Schoolflo from '../schoolflo.png';
 import Momenta from '../Momenta.png';
@@ -45,7 +45,15 @@ export const projects = [
     year: '2026',
     cover: Dashboard,
     liveUrl: 'https://stafflo.vercel.app/',
-    stack: ['React 19', 'TanStack Query', 'Tailwind CSS', 'Node.js', 'Express 5', 'MongoDB', 'Zod'],
+    stack: [
+      'React 19',
+      'TanStack Query',
+      'Tailwind CSS',
+      'Node.js',
+      'Express 5',
+      'MongoDB',
+      'Zod',
+    ],
     description: [
       'Staffium is the internal staff portal for StarTech One, being upgraded into a full HR system. Staff clock in with their location against an attendance window set in Lagos time, apply for leave and raise support tickets. Admins and team leads manage departments, assign tasks and review requests.',
       'Payroll is calculated from each month’s records and keeps a snapshot of every deduction, so a payslip always explains itself. Approving leave turns past absences into leave and reverses their penalties, unless that month’s payroll has already been generated.',
@@ -62,7 +70,15 @@ export const projects = [
     year: '2026',
     cover: Anivad,
     liveUrl: 'https://anivad.onrender.com/',
-    stack: ['React 19', 'TypeScript', 'Vite PWA', 'Express 5', 'MongoDB', 'Web Crypto', 'Playwright'],
+    stack: [
+      'React 19',
+      'TypeScript',
+      'Vite PWA',
+      'Express 5',
+      'MongoDB',
+      'Web Crypto',
+      'Playwright',
+    ],
     description: [
       'Anivad is a private, installable vault for developer .env files and personal documents. Everything is encrypted in the browser with AES-256-GCM before it is uploaded, so the server and file storage only ever hold ciphertext.',
       'Signing in and unlocking are separate steps. You sign in with a passkey, or a password and an authenticator app, then unlock the vault with a passphrase the server never sees. The key is derived with Argon2id in a background worker, and an offline recovery key replaces any server-side reset.',
@@ -93,7 +109,15 @@ export const projects = [
     year: '2026',
     cover: Ufeja,
     liveUrl: 'https://www.ufeja.ng',
-    stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB', 'Cloudinary'],
+    stack: [
+      'React 18',
+      'Vite',
+      'Tailwind CSS',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Cloudinary',
+    ],
     description: [
       'Ufeja combines flight and hotel search with a directory of local businesses, built around an affiliate programme: partners share a link, every referred booking earns a commission recorded at the time of booking, and admins approve and pay out.',
       'Bookings go through saved checkout quotes that hold their price for 15 minutes. Admins set markup rules by booking type and currency, each change is versioned, and existing quotes keep the price they were given.',
@@ -109,7 +133,15 @@ export const projects = [
     category: 'Web app',
     year: '2026',
     cover: Linafri,
-    stack: ['Next.js 16', 'TypeScript', 'Tailwind CSS 4', 'Prisma', 'PostgreSQL', 'Better Auth', 'Leaflet'],
+    stack: [
+      'Next.js 16',
+      'TypeScript',
+      'Tailwind CSS 4',
+      'Prisma',
+      'PostgreSQL',
+      'Better Auth',
+      'Leaflet',
+    ],
     description: [
       'Linafri is a marketplace for short and medium stays in service apartments in Lagos and Abuja. Guests search listings on a map, see the full price before they book, confirm availability and pay online.',
       'Hosts apply to join, and admins review each application before the host can publish listings. Hosts then manage their apartments, availability and booking requests from their own dashboard.',
@@ -120,7 +152,8 @@ export const projects = [
   {
     slug: 'simipay',
     name: 'SimiPay',
-    summary: 'Mobile spending tracker for managing money, setting financial goals and tracking progress.',
+    summary:
+      'Mobile spending tracker for managing money, setting financial goals and tracking progress.',
     category: 'Mobile app',
     cover: SimiPay,
     description: [
@@ -137,7 +170,16 @@ export const projects = [
     year: '2026',
     cover: Schoolflo,
     liveUrl: 'https://schoolflo.vercel.app/',
-    stack: ['React', 'Vite', 'Zustand', 'SCSS', 'Node.js', 'Express', 'MongoDB', 'Paystack'],
+    stack: [
+      'React',
+      'Vite',
+      'Zustand',
+      'SCSS',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Paystack',
+    ],
     description: [
       'Schoolflo is a school management portal for Nigerian secondary schools, with separate experiences for admins, teachers, students and parents. It covers results, attendance, fees, assignments, the library and timetables.',
       'Results use a five-part score (two continuous assessments, class work, project and exam), weighted GPA and class ranking. Term reports carry earlier terms forward, and report cards, leaving certificates and admission letters are generated as PDFs.',
@@ -147,11 +189,18 @@ export const projects = [
   {
     slug: 'momenta',
     name: 'Momenta',
-    summary: 'One photo a day, turned into weekly, monthly and yearly moments. No account needed.',
+    summary:
+      'One photo a day, turned into weekly, monthly and yearly moments. No account needed.',
     category: 'Mobile app',
     year: '2026',
     cover: Momenta,
-    stack: ['React Native', 'Expo', 'Expo Router', 'NativeWind', 'AsyncStorage'],
+    stack: [
+      'React Native',
+      'Expo',
+      'Expo Router',
+      'NativeWind',
+      'AsyncStorage',
+    ],
     description: [
       'Momenta asks for one meaningful photo each day and turns the collection into weekly, monthly and yearly moments, organised purely by date.',
       'It is local-first: there is no account and no server, and photos stay on the phone. A daily reminder helps keep the habit going.',
@@ -160,7 +209,8 @@ export const projects = [
   {
     slug: 'simicare',
     name: 'SimiCare',
-    summary: 'Medication reminder app with dose schedules for morning, afternoon and night.',
+    summary:
+      'Medication reminder app with dose schedules for morning, afternoon and night.',
     category: 'Mobile app',
     cover: SimiCare,
     description: [

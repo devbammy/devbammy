@@ -13,9 +13,22 @@ const HeroScreen = ({ onNext }) => {
       // Entrance: headline lines and the big name rise out of their masks.
       const intro = gsap.timeline({ delay: 0.1 });
       intro
-        .from('[data-line]', { yPercent: 110, duration: 1.1, stagger: 0.09, ease: 'power4.out' })
-        .from('[data-letter]', { yPercent: 105, duration: 1.2, stagger: 0.028, ease: 'power4.out' }, 0.15)
-        .from('[data-fade]', { autoAlpha: 0, y: 14, duration: 0.8, stagger: 0.1 }, 0.55);
+        .from('[data-line]', {
+          yPercent: 110,
+          duration: 1.1,
+          stagger: 0.09,
+          ease: 'power4.out',
+        })
+        .from(
+          '[data-letter]',
+          { yPercent: 105, duration: 1.2, stagger: 0.028, ease: 'power4.out' },
+          0.15,
+        )
+        .from(
+          '[data-fade]',
+          { autoAlpha: 0, y: 14, duration: 0.8, stagger: 0.1 },
+          0.55,
+        );
 
       // Exit: the hero stays pinned while the next screen slides over it.
       gsap
@@ -57,8 +70,9 @@ const HeroScreen = ({ onNext }) => {
 
       <div className={styles.topRight} data-corner>
         <p data-fade>
-          I’m {site.name}, a full-stack developer. I design and build web apps, mobile apps and the
-          back ends behind them, and add AI where it saves your team time.
+          I’m {site.name}, a full-stack developer. I design and build web and
+          mobile apps, their back ends, and add AI where it saves your team
+          time.
         </p>
       </div>
 
@@ -69,7 +83,8 @@ const HeroScreen = ({ onNext }) => {
       {site.available && (
         <p className={styles.available} data-corner>
           <span data-fade>
-            <span className="dot" aria-hidden="true" /> Available for new projects
+            <span className="dot" aria-hidden="true" /> Available for new
+            projects
           </span>
         </p>
       )}
@@ -82,7 +97,12 @@ const HeroScreen = ({ onNext }) => {
         ))}
       </p>
 
-      <button type="button" className={styles.peek} onClick={onNext} aria-label="Go to About me">
+      <button
+        type="button"
+        className={styles.peek}
+        onClick={onNext}
+        aria-label="Go to About me"
+      >
         <HiChevronDown aria-hidden="true" />
         <HiChevronDown aria-hidden="true" />
       </button>
