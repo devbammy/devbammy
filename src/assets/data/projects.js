@@ -2,12 +2,12 @@
    PROJECTS
    ------------------------------------------------------------
    To add a project:
-   1. Put its cover image in src/assets/projects/ (any size; a
-      16:10 or 4:3 landscape screenshot at 1600px+ wide looks best).
+   1. Put its cover image in src/assets/ (any size; a 16:10 or 4:3
+      landscape screenshot at 1600px+ wide looks best).
    2. Import it below and add an object to `projects`.
-   3. Order matters: the list renders top to bottom. Set
-      `featured: true` on the ones you want on the home page
-      (4 or 6 keeps the grid even).
+   3. Order matters: the list renders top to bottom.
+   4. Optional: add a small share image as public/og/<slug>.jpg
+      (under ~300 KB) for WhatsApp and LinkedIn link previews.
 
    Fields (only slug, name, summary and cover are required):
      slug        url part: /project/<slug>
@@ -26,165 +26,146 @@
    ============================================================ */
 
 import Dashboard from '../dashboard.png';
-import Furniture from '../furniture.png';
-import Carelynk from '../carelynk.png';
+import Anivad from '../anivad.png';
+import Linafri from '../linafri.png';
 import Rydexo from '../rydexo.png';
-import RentXSpace from '../rentxspace.png';
-import SwapAm from '../swapam.png';
-import CareerMan from '../career.png';
-import QrGenerator from '../eleventh.png';
-import EmeyoShop from '../emayoShop.png';
-import CoachSeyifunmi from '../coach.png';
-import EmayoPortfolio from '../emayo.png';
+import Ufeja from '../ufeja.png';
+import Schoolflo from '../schoolflo.png';
+import Momenta from '../Momenta.png';
+import SimiPay from '../SimiPay.png';
+import SimiCare from '../SimiCare.png';
 
 export const projects = [
   {
     slug: 'staffium',
     name: 'Staffium',
-    summary: 'HR dashboard for staff records, attendance, tasks and payroll summaries.',
+    summary:
+      'Staff management and HR system for attendance, leave, payroll, tasks and support tickets.',
     category: 'Web app',
+    year: '2026',
     cover: Dashboard,
     liveUrl: 'https://stafflo.vercel.app/',
-    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Chart.js'],
+    stack: ['React 19', 'TanStack Query', 'Tailwind CSS', 'Node.js', 'Express 5', 'MongoDB', 'Zod'],
     description: [
-      'Staffium is an HR dashboard built to streamline employee management. It brings real-time analytics, team performance tracking and staff records into one interface designed for fast decisions.',
-      'Admins manage attendance, payroll summaries, tasks and departments from a single responsive dashboard, while staff get their own portal.',
+      'Staffium is the internal staff portal for StarTech One, being upgraded into a full HR system. Staff clock in with their location against an attendance window set in Lagos time, apply for leave and raise support tickets. Admins and team leads manage departments, assign tasks and review requests.',
+      'Payroll is calculated from each month’s records and keeps a snapshot of every deduction, so a payslip always explains itself. Approving leave turns past absences into leave and reverses their penalties, unless that month’s payroll has already been generated.',
+      'The upgrade began with a security and bug audit: every staff member can now reach only their own records, every write is validated, and the money and attendance rules are covered by automated tests.',
     ],
     featured: true,
   },
   {
-    slug: 'carelynk',
-    name: 'Carelynk',
-    summary: 'Healthcare platform for booking appointments and messaging doctors.',
+    slug: 'anivad',
+    name: 'Anivad',
+    summary:
+      'Encrypted web vault for developer .env files and personal documents. Files are encrypted before upload.',
     category: 'Web app',
-    cover: Carelynk,
-    liveUrl: 'https://carelynk.vercel.app/',
-    stack: ['React', 'Node.js', 'PostgreSQL', 'Socket.io'],
+    year: '2026',
+    cover: Anivad,
+    liveUrl: 'https://anivad.onrender.com/',
+    stack: ['React 19', 'TypeScript', 'Vite PWA', 'Express 5', 'MongoDB', 'Web Crypto', 'Playwright'],
     description: [
-      'Carelynk connects patients with healthcare providers. It offers appointment scheduling, access to medical records and real-time messaging.',
-      'The interface uses calm colours and a clear information hierarchy to reduce friction in healthcare interactions, with accessibility treated as a requirement.',
+      'Anivad is a private, installable vault for developer .env files and personal documents. Everything is encrypted in the browser with AES-256-GCM before it is uploaded, so the server and file storage only ever hold ciphertext.',
+      'Signing in and unlocking are separate steps. You sign in with a passkey, or a password and an authenticator app, then unlock the vault with a passphrase the server never sees. The key is derived with Argon2id in a background worker, and an offline recovery key replaces any server-side reset.',
+      'The built-in .env editor keeps comments, order and quoting exactly as written, and hides values until you reveal them. The production build is tested end to end in Chromium, Firefox and WebKit.',
     ],
     featured: true,
   },
   {
     slug: 'rydexo',
     name: 'Rydexo',
-    summary: 'Car rental and ride booking with pricing, specs and live availability.',
-    category: 'Mobile app',
+    summary:
+      'Luxury car rental platform with live availability, daily pricing and online booking.',
+    category: 'Web app',
     cover: Rydexo,
     liveUrl: 'https://rydexo.vercel.app/',
-    stack: ['React Native', 'Node.js', 'Google Maps API', 'MongoDB'],
     description: [
-      'Rydexo connects riders with drivers and rental cars. It features real-time tracking, fare estimates, route optimisation and driver ratings.',
-      'The map-centred interface lets people book quickly while keeping every trip and vehicle detail in view.',
+      'Rydexo is a booking platform for luxury car rentals. Customers browse the fleet, compare specifications and features, see the daily rate, and reserve a car for their dates with pick-up and return details.',
+      'Behind it, the team manages the fleet and availability, so customers only book cars that are free for the dates they choose.',
     ],
     featured: true,
   },
   {
-    slug: 'furniture',
-    name: 'Furniture store',
-    summary: 'Online furniture shop with filters, wishlist, cart and Stripe checkout.',
-    category: 'E-commerce',
-    cover: Furniture,
-    liveUrl: 'https://furniture-beryl-seven.vercel.app/',
-    stack: ['React', 'SCSS', 'Firebase', 'Stripe'],
+    slug: 'ufeja',
+    name: 'Ufeja Market',
+    summary:
+      'Travel and local business platform: flight and hotel search, a business directory and affiliate payouts.',
+    category: 'Web app',
+    year: '2026',
+    cover: Ufeja,
+    liveUrl: 'https://www.ufeja.ng',
+    stack: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB', 'Cloudinary'],
     description: [
-      'A furniture store focused on clear product presentation and a short path to checkout. Generous whitespace lets each piece stand out.',
-      'Shoppers filter by category, material, price and stock, save items to a wishlist and pay through a streamlined Stripe checkout.',
+      'Ufeja combines flight and hotel search with a directory of local businesses, built around an affiliate programme: partners share a link, every referred booking earns a commission recorded at the time of booking, and admins approve and pay out.',
+      'Bookings go through saved checkout quotes that hold their price for 15 minutes. Admins set markup rules by booking type and currency, each change is versioned, and existing quotes keep the price they were given.',
+      'Accounts support email or Google sign-in with silent session refresh, and travel suppliers sit behind one swappable provider interface, so live airline and hotel APIs can replace the test provider without touching the rest of the app.',
     ],
     featured: true,
   },
   {
-    slug: 'rentxspace',
-    name: 'RentXSpace',
-    summary: 'Rental marketplace where hosts list spaces and tenants book and pay.',
+    slug: 'linafri',
+    name: 'Linafri',
+    summary:
+      'Service-apartment marketplace for Lagos and Abuja, connecting guests with verified hosts.',
     category: 'Web app',
-    cover: RentXSpace,
-    liveUrl: 'https://rentxspace.vercel.app/',
-    stack: ['Next.js', 'Sass', 'MongoDB', 'Clerk', 'Stripe'],
+    year: '2026',
+    cover: Linafri,
+    stack: ['Next.js 16', 'TypeScript', 'Tailwind CSS 4', 'Prisma', 'PostgreSQL', 'Better Auth', 'Leaflet'],
     description: [
-      'RentXSpace simplifies finding and renting spaces, with listing search, booking management and secure payments.',
-      'Hosts list spaces and track bookings from their dashboard, while tenants move from search to payment in a few steps.',
+      'Linafri is a marketplace for short and medium stays in service apartments in Lagos and Abuja. Guests search listings on a map, see the full price before they book, confirm availability and pay online.',
+      'Hosts apply to join, and admins review each application before the host can publish listings. Hosts then manage their apartments, availability and booking requests from their own dashboard.',
+      'It is built on the Next.js App Router with strict TypeScript, server-side validation and email-verified accounts, with availability checked on the server to prevent double bookings.',
     ],
     featured: true,
   },
   {
-    slug: 'swapam',
-    name: 'SwapAm',
-    summary: 'Peer-to-peer marketplace for swapping items with people nearby.',
-    category: 'Web app',
-    cover: SwapAm,
-    liveUrl: 'https://swap-am-mauve.vercel.app/',
-    stack: ['React', 'Express.js', 'MongoDB', 'WebSockets'],
+    slug: 'simipay',
+    name: 'SimiPay',
+    summary: 'Mobile spending tracker for managing money, setting financial goals and tracking progress.',
+    category: 'Mobile app',
+    cover: SimiPay,
     description: [
-      'SwapAm lets people list items they no longer need and swap them with others in their area.',
-      'It includes chat, user ratings, matching and item condition checks so trades stay safe and trustworthy.',
+      'SimiPay helps people see where their money goes. Users record their spending, set financial goals and follow their progress towards them from a simple mobile interface.',
     ],
     featured: true,
   },
   {
-    slug: 'careerman',
-    name: 'CareerMan',
-    summary: 'Job application tracker with resume versions and AI mock interviews.',
+    slug: 'schoolflo',
+    name: 'Schoolflo',
+    summary:
+      'School management portal for results, attendance, fees, assignments and timetables across four roles.',
     category: 'Web app',
-    cover: CareerMan,
-    liveUrl: 'https://careerman.vercel.app/',
-    stack: ['React', 'Firebase', 'Tailwind CSS', 'OpenAI API'],
+    year: '2026',
+    cover: Schoolflo,
+    liveUrl: 'https://schoolflo.vercel.app/',
+    stack: ['React', 'Vite', 'Zustand', 'SCSS', 'Node.js', 'Express', 'MongoDB', 'Paystack'],
     description: [
-      'CareerMan helps job seekers manage their pipeline: applications, resume versions, interviews and AI-powered mock interview practice.',
-      'A board layout keeps dozens of applications easy to follow from first send to offer.',
+      'Schoolflo is a school management portal for Nigerian secondary schools, with separate experiences for admins, teachers, students and parents. It covers results, attendance, fees, assignments, the library and timetables.',
+      'Results use a five-part score (two continuous assessments, class work, project and exam), weighted GPA and class ranking. Term reports carry earlier terms forward, and report cards, leaving certificates and admission letters are generated as PDFs.',
+      'Parents pay fees online through Paystack or Flutterwave, announcements go out by email and SMS, and admins can import student and teacher accounts in bulk from a spreadsheet.',
     ],
   },
   {
-    slug: 'qr-generator',
-    name: 'Event QR generator',
-    summary: 'Generates and validates QR entry tickets for events, in bulk.',
-    category: 'Web app',
-    cover: QrGenerator,
-    liveUrl: 'https://qr-code-generator-sandy-eight.vercel.app/',
-    stack: ['React', 'Canvas API', 'Node.js', 'QRCode.js'],
+    slug: 'momenta',
+    name: 'Momenta',
+    summary: 'One photo a day, turned into weekly, monthly and yearly moments. No account needed.',
+    category: 'Mobile app',
+    year: '2026',
+    cover: Momenta,
+    stack: ['React Native', 'Expo', 'Expo Router', 'NativeWind', 'AsyncStorage'],
     description: [
-      'A tool for event organisers to generate unique QR codes for entry tickets, in bulk, and send them by email.',
-      'On the day, codes are checked with a phone scanner, so large events can verify entry in seconds.',
+      'Momenta asks for one meaningful photo each day and turns the collection into weekly, monthly and yearly moments, organised purely by date.',
+      'It is local-first: there is no account and no server, and photos stay on the phone. A daily reminder helps keep the habit going.',
     ],
   },
   {
-    slug: 'emeyo-shop',
-    name: 'Emeyo Trend Wears',
-    summary: 'Fashion store with lookbook galleries and Paystack checkout.',
-    category: 'E-commerce',
-    cover: EmeyoShop,
-    liveUrl: 'https://emayotrendwears.com/',
-    stack: ['React', 'SCSS', 'Paystack', 'Cloudinary'],
+    slug: 'simicare',
+    name: 'SimiCare',
+    summary: 'Medication reminder app with dose schedules for morning, afternoon and night.',
+    category: 'Mobile app',
+    cover: SimiCare,
     description: [
-      'Emeyo Trend Wears is a fashion store with lookbook-style product galleries for the latest clothing and accessories.',
-      'Images load lazily and checkout is built mobile first, so the store stays fast on any connection.',
-    ],
-  },
-  {
-    slug: 'coach-seyifunmi',
-    name: 'Coach Seyifunmi',
-    summary: 'Personal brand site for a coach, with services and session booking.',
-    category: 'Website',
-    cover: CoachSeyifunmi,
-    liveUrl: 'https://coachseyifunmi.com/',
-    stack: ['React', 'SCSS', 'Framer Motion', 'Calendly API'],
-    description: [
-      'A personal brand website for Coach Seyifunmi that presents coaching services and client stories in a clean editorial layout.',
-      'Visitors can read about each service and schedule a session from any device.',
-    ],
-  },
-  {
-    slug: 'emayo-portfolio',
-    name: 'Emayo portfolio',
-    summary: 'Gallery-led portfolio for a designer, with case study pages.',
-    category: 'Website',
-    cover: EmayoPortfolio,
-    liveUrl: 'https://emmanuel.emayotrendwears.com/',
-    stack: ['React', 'SCSS', 'Framer Motion', 'GSAP'],
-    description: [
-      'A portfolio for Emayo that presents design work through a curated project grid and case study pages.',
-      'Scroll-driven animation and careful typography tell the story behind each project.',
+      'SimiCare helps people take their medication on time. Users add each medicine with its strength, category and form (tablet, capsule, syringe or drops), then choose morning, afternoon or night doses with the quantity for each.',
+      'Every medication gets its own reminder schedule, colour and notes, such as “take after meals”.',
     ],
   },
 ];
