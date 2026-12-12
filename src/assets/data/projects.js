@@ -132,6 +132,7 @@ export const projects = [
       'Service-apartment marketplace for Lagos and Abuja, connecting guests with verified hosts.',
     category: 'Web app',
     year: '2026',
+    liveUrl: 'https://linafri.onrender.com',
     cover: Linafri,
     stack: [
       'Next.js 16',
