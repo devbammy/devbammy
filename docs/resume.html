@@ -347,12 +347,15 @@
         <p class="title"><i></i>Full-Stack Web and Mobile Developer</p>
       </div>
       <p class="contact">
-        <span><b>Email</b> olorunyomiemmanuelb@gmail.com</span>
+        <span
+          ><b>Email</b>
+          <a href="mailto:devbammy@gmail.com">devbammy@gmail.com</a></span
+        >
         <span><b>Phone</b> +234 811 100 6160</span>
         <span><b>Location</b> Abuja, Nigeria</span>
         <span
           ><b>Portfolio</b>
-          <a href="https://devbammy.vercel.app">devbammy.vercel.app</a></span
+          <a href="https://www.devbammy.site">devbammy.site</a></span
         >
         <span
           ><b>GitHub</b>
@@ -370,13 +373,16 @@
     <section>
       <h2>Profile</h2>
       <p class="summary">
-        Full-stack developer who designs, builds and ships complete products:
-        React and Next.js front ends, React Native mobile apps, and Node.js APIs
-        on MongoDB and PostgreSQL. Recent work includes a client-side encrypted
-        vault, a school management portal with online fee payments, and an
-        operations system for a serviced apartment business. Comfortable owning
-        a product from requirements and data model through testing and
-        deployment.
+        Full-stack developer with 7 years in ICT and web development, building
+        web and mobile products with React, Next.js, React Native and Node.js on
+        MongoDB and PostgreSQL. Recent work includes an HR and payroll system, a
+        service-apartment marketplace, a school management portal and a
+        client-side encrypted file vault, covering data modelling,
+        authentication, payments, testing and deployment. Experience as a
+        product manager and ICT manager means I am as comfortable planning a
+        release with founders as I am writing the code. I mentor junior
+        developers and use AI tools such as Claude Code and OpenAI to ship
+        faster.
       </p>
     </section>
 
@@ -401,10 +407,12 @@
         <dd>MongoDB with Mongoose, PostgreSQL with Prisma</dd>
         <dt>Testing</dt>
         <dd>Vitest, Jest, Playwright, Supertest, React Testing Library</dd>
+        <dt>Payments</dt>
+        <dd>Paystack, Flutterwave, Stripe</dd>
         <dt>Tools and services</dt>
         <dd>
-          Git and GitHub, Vercel, Render, Cloudinary, Paystack, Flutterwave,
-          Twilio, Figma
+          Git and GitHub, Vercel, Render, Cloudinary, Twilio, Figma, Claude
+          Code, OpenAI
         </dd>
       </dl>
     </section>
@@ -415,94 +423,44 @@
       <div class="item">
         <div class="row">
           <h3>
+            Staffium
+            <small>staff management and HR system for StarTech One</small>
+          </h3>
+          <span class="meta"
+            ><a href="https://stafflo.vercel.app/">stafflo.vercel.app</a> |
+            2026</span
+          >
+        </div>
+        <p class="stack">
+          React 19, TanStack Query, Tailwind CSS, Node.js, Express 5, MongoDB,
+          Zod
+        </p>
+        <ul>
+          <li>Built the company's internal staff portal and am extending it into a full HR system: location-checked clock-in against an attendance window, leave requests, departments, task assignment and support tickets.</li>
+          <li>Calculated payroll from each month's records and stored a snapshot of every deduction, so each payslip explains itself; approving leave reverses absence penalties unless that month's payroll is already generated.</li>
+          <li>Ran a security and bug audit that restricted every staff member to their own records, validated every write, and covered the money and attendance rules with automated tests.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row">
+          <h3>
             Anivad
             <small>encrypted vault for .env files and personal documents</small>
           </h3>
-          <span class="meta">2026</span>
+          <span class="meta"
+            ><a href="https://anivad.onrender.com/">anivad.onrender.com</a> |
+            2026</span
+          >
         </div>
         <p class="stack">
           React 19, TypeScript, Vite PWA, Express 5, MongoDB, Web Crypto,
           Playwright
         </p>
         <ul>
-          <li>
-            Built an installable web vault that encrypts every file in the
-            browser with AES-256-GCM before upload, so the server and object
-            storage only ever hold ciphertext.
-          </li>
-          <li>
-            Separated sign-in from unlock: passkey or password plus
-            authenticator sign-in, then a passphrase-derived key (Argon2id in a
-            Web Worker) the server never sees, with an offline recovery key.
-          </li>
-          <li>
-            Wrote a lossless .env editor that preserves comments, order and
-            quoting, and covered the production bundle with Playwright tests on
-            Chromium, Firefox and WebKit.
-          </li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <h3>
-            SchoolFlo
-            <small
-              >school management portal for Nigerian secondary schools</small
-            >
-          </h3>
-          <span class="meta">2026</span>
-        </div>
-        <p class="stack">
-          React, Vite, Zustand, SCSS, Node.js, Express, MongoDB, Paystack,
-          Flutterwave, Cloudinary
-        </p>
-        <ul>
-          <li>
-            Built a portal for four roles (admin, teacher, student, parent)
-            covering results, attendance, fees, assignments, library and
-            timetables.
-          </li>
-          <li>
-            Implemented grading with five score components, weighted GPA, class
-            ranking and cumulative reporting across terms, with printable PDF
-            report output.
-          </li>
-          <li>
-            Integrated online fee payment through Paystack and Flutterwave,
-            email notifications, SMS announcements, and CSV bulk import of
-            student and teacher accounts.
-          </li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <h3>
-            Inventra
-            <small>operations system for a serviced apartment business</small>
-          </h3>
-          <span class="meta">2026</span>
-        </div>
-        <p class="stack">
-          React 19, TypeScript, Tailwind CSS, Express 5, Prisma, PostgreSQL,
-          Vitest, Playwright
-        </p>
-        <ul>
-          <li>
-            Built staff-only software for reservations, availability, guests,
-            check-in and check-out, payments, expenses, reporting and audit.
-          </li>
-          <li>
-            Made double bookings impossible at the database level with a
-            PostgreSQL exclusion constraint, instead of relying on application
-            code.
-          </li>
-          <li>
-            Shared types, permissions and money and date helpers between API and
-            web in a TypeScript monorepo, with integration and end-to-end tests
-            on the business rules.
-          </li>
+          <li>Built an installable web vault that encrypts every file in the browser with AES-256-GCM before upload, so the server and object storage only ever hold ciphertext.</li>
+          <li>Separated sign-in from unlock: passkey or password plus authenticator sign-in, then a passphrase-derived key (Argon2id in a Web Worker) the server never sees, with an offline recovery key.</li>
+          <li>Wrote a lossless .env editor that preserves comments, order and quoting, and covered the production build with Playwright tests on Chromium, Firefox and WebKit.</li>
         </ul>
       </div>
 
@@ -512,46 +470,56 @@
             Linafri
             <small>service-apartment marketplace for Lagos and Abuja</small>
           </h3>
-          <span class="meta">2026</span>
+          <span class="meta"
+            ><a href="https://linafri.onrender.com">linafri.onrender.com</a> |
+            2026</span
+          >
         </div>
         <p class="stack">
           Next.js 16 (App Router), TypeScript, Tailwind CSS 4, Prisma,
           PostgreSQL, Better Auth, Leaflet
         </p>
         <ul>
-          <li>
-            Building a marketplace with guest, host and admin roles,
-            email-verified accounts and a host application review flow.
-          </li>
-          <li>
-            Set up strict TypeScript, Zod validation, map-based listings with
-            Leaflet, and unit and integration tests with Vitest.
-          </li>
+          <li>Built a marketplace for short and medium stays where guests search listings on a map, see the full price before booking, and pay online.</li>
+          <li>Added host applications with admin review, and host dashboards for listings, availability and bookings.</li>
+          <li>Checked availability on the server to prevent double bookings, with strict TypeScript and verified accounts.</li>
         </ul>
       </div>
 
       <div class="item">
         <div class="row">
           <h3>
-            StarTech Staff
-            <small>staff management app for StarTech One</small>
+            Schoolflo
+            <small
+              >school management portal for Nigerian secondary schools</small
+            >
           </h3>
-          <span class="meta">2026</span>
+          <span class="meta"
+            ><a href="https://schoolflo.vercel.app/">schoolflo.vercel.app</a> |
+            2026</span
+          >
         </div>
         <p class="stack">
-          React 19, TanStack Query, Tailwind CSS, Radix UI, Express 5, MongoDB,
-          JWT
+          React, Vite, Zustand, SCSS, Node.js, Express, MongoDB, Paystack,
+          Flutterwave, Cloudinary
         </p>
         <ul>
-          <li>
-            Built the company's internal staff portal: role-based access for
-            admins and staff, departments, clock-in and clock-out, task
-            assignment, and profile and salary records.
-          </li>
-          <li>
-            Added scheduled jobs, Excel exports and Cloudinary uploads; the
-            portal is being extended into a full HR system.
-          </li>
+          <li>Built a portal for admins, teachers, students and parents covering results, attendance, fees and timetables.</li>
+          <li>Implemented grading with five score components, weighted GPA, class ranking and cumulative term reports, with report cards, leaving certificates and admission letters generated as PDFs.</li>
+          <li>Integrated online fee payment through Paystack and Flutterwave, email and SMS announcements, and bulk import of student and teacher accounts from a spreadsheet.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row">
+          <h3>Rydexo <small>luxury car rental platform</small></h3>
+          <span class="meta"
+            ><a href="https://rydexo.vercel.app/">rydexo.vercel.app</a></span
+          >
+        </div>
+        <ul>
+          <li>Built a booking platform where customers browse the fleet, compare specifications and daily rates, and reserve a car with pick-up and return details.</li>
+          <li>Gave the team fleet and availability management, so customers can only book cars that are free for their dates.</li>
         </ul>
       </div>
 
@@ -564,17 +532,26 @@
           React Native, Expo, Expo Router, NativeWind, AsyncStorage
         </p>
         <ul>
-          <li>
-            Built a local-first mobile app with no account or back end: one
-            photo a day, grouped into weekly, monthly and yearly moments, with
-            daily reminders and Jest unit tests.
-          </li>
+          <li>Built a local-first mobile app with no account or back end: one photo a day, grouped into weekly, monthly and yearly moments, with daily reminders and Jest unit tests.</li>
         </ul>
       </div>
     </section>
 
     <section>
       <h2>Work experience</h2>
+
+      <div class="item">
+        <div class="row">
+          <h3>Self-employed</h3>
+          <span class="meta">Aug 2019 - Present | Abuja, Nigeria</span>
+        </div>
+        <p class="role">Freelance Full-Stack Developer</p>
+        <ul>
+          <li>Design, build and ship web apps, mobile apps and APIs for clients, from requirements and data model through testing and deployment.</li>
+          <li>Delivered products including Staffium (HR and payroll for StarTech One), Linafri, Schoolflo, Anivad and Rydexo; see Selected projects.</li>
+          <li>Turn Figma designs into responsive interfaces, and integrate authentication, payments and AI features into client products.</li>
+        </ul>
+      </div>
 
       <div class="item">
         <div class="row">
@@ -585,22 +562,11 @@
           Product Manager, Frontend Developer and Frontend Tutor
         </p>
         <ul>
-          <li>
-            Implemented pixel-accurate, responsive interfaces from Figma
-            designs.
-          </li>
-          <li>
-            Refactored data fetching with React Query, removing redundant API
-            calls and improving client-side caching.
-          </li>
-          <li>
-            Reduced the initial bundle size with code splitting and dynamic
-            imports, improving site speed.
-          </li>
-          <li>
-            Ran tutoring sessions on frontend technologies and mentored junior
-            developers and students.
-          </li>
+          <li>Built pixel-accurate, responsive React and Next.js interfaces from Figma designs.</li>
+          <li>Refactored data fetching with React Query, removing redundant API calls and improving client-side caching.</li>
+          <li>Reduced the initial bundle size with code splitting and dynamic imports, improving page load speed.</li>
+          <li>Planned product features and releases with stakeholders, turning business requirements into shipped work.</li>
+          <li>Ran tutoring sessions on frontend technologies and mentored junior developers and students.</li>
         </ul>
       </div>
 
@@ -611,14 +577,9 @@
         </div>
         <p class="role">ICT Manager</p>
         <ul>
-          <li>
-            Managed all ICT operations, including systems setup, technical
-            support and software installation.
-          </li>
-          <li>
-            Designed and maintained the company website, and set up custom staff
-            email accounts through cPanel.
-          </li>
+          <li>Managed all ICT operations, including systems setup, technical support and software installation.</li>
+          <li>Designed, built and maintained the company website, keeping content current and the site online.</li>
+          <li>Set up staff email accounts through cPanel and supported the company's social media.</li>
         </ul>
       </div>
 
@@ -629,11 +590,8 @@
         </div>
         <p class="role">ICT Manager</p>
         <ul>
-          <li>
-            Delivered digital design projects for clients from concept to
-            completion, including social media graphics, banners and marketing
-            assets.
-          </li>
+          <li>Designed social media graphics, banners and marketing assets for clients in Photoshop, from concept to delivery.</li>
+          <li>Worked with content creators and marketers to increase audience engagement.</li>
         </ul>
       </div>
     </section>
