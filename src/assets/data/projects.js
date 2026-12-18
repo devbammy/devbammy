@@ -59,6 +59,11 @@ export const projects = [
       'Payroll is calculated from each month’s records and keeps a snapshot of every deduction, so a payslip always explains itself. Approving leave turns past absences into leave and reverses their penalties, unless that month’s payroll has already been generated.',
       'The upgrade began with a security and bug audit: every staff member can now reach only their own records, every write is validated, and the money and attendance rules are covered by automated tests.',
     ],
+    testLogins: [
+      { role: 'Team lead', email: 'teamlead@stafflo.test', password: 'cILXkmmZMGUA-64' },
+      { role: 'Staff', email: 'staff@stafflo.test', password: 'SI1LDG6KYTY2-85' },
+      { role: 'SIWES intern', email: 'intern@stafflo.test', password: 'UByz5SxC5KaX-76' },
+    ],
     featured: true,
   },
   {
