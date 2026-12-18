@@ -37,8 +37,8 @@ import SimiCare from '../SimiCare.png';
 
 export const projects = [
   {
-    slug: 'staffium',
-    name: 'Staffium',
+    slug: 'Stafflo',
+    name: 'Stafflo',
     summary:
       'Staff management and HR system for attendance, leave, payroll, tasks and support tickets.',
     category: 'Web app',
@@ -55,7 +55,7 @@ export const projects = [
       'Zod',
     ],
     description: [
-      'Staffium is the internal staff portal for StarTech One, being upgraded into a full HR system. Staff clock in with their location against an attendance window set in Lagos time, apply for leave and raise support tickets. Admins and team leads manage departments, assign tasks and review requests.',
+      'Stafflo is the internal staff portal for StarTech One, being upgraded into a full HR system. Staff clock in with their location against an attendance window set in Lagos time, apply for leave and raise support tickets. Admins and team leads manage departments, assign tasks and review requests.',
       'Payroll is calculated from each month’s records and keeps a snapshot of every deduction, so a payslip always explains itself. Approving leave turns past absences into leave and reverses their penalties, unless that month’s payroll has already been generated.',
       'The upgrade began with a security and bug audit: every staff member can now reach only their own records, every write is validated, and the money and attendance rules are covered by automated tests.',
     ],

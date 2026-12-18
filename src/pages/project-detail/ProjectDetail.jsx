@@ -1,11 +1,39 @@
+import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { HiArrowLeft, HiArrowRight, HiArrowUpRight } from 'react-icons/hi2';
+import {
+  HiArrowLeft,
+  HiArrowRight,
+  HiArrowUpRight,
+  HiCheck,
+  HiOutlineClipboard,
+} from 'react-icons/hi2';
 import { getNextProject, getProjectBySlug } from '../../assets/data/projects';
 import NotFound from '../not-found/NotFound';
 import Reveal from '../../components/utils/reveal/Reveal';
 import { useSeo } from '../../lib/useSeo';
 import styles from './projectDetail.module.scss';
+
+const CopyField = ({ label, value }) => {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(value);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1500);
+    } catch {
+      // Clipboard can be blocked; the value is still visible to select by hand.
+    }
+  };
+  return (
+    <span className={styles.copyField}>
+      <code>{value}</code>
+      <button type="button" onClick={copy} aria-label={`Copy ${label.toLowerCase()} ${value}`}>
+        {copied ? <HiCheck aria-hidden="true" /> : <HiOutlineClipboard aria-hidden="true" />}
+      </button>
+    </span>
+  );
+};
 
 const ProjectDetail = () => {
   const { slug } = useParams();
@@ -100,6 +128,24 @@ const ProjectDetail = () => {
           {project.description?.map((para) => (
             <p key={para.slice(0, 24)}>{para}</p>
           ))}
+
+          {project.testLogins?.length > 0 && (
+            <div className={styles.logins}>
+              <h2>Try it yourself</h2>
+              <p className={styles.loginsNote}>
+                Sign in on the live site with any of these demo accounts to see each role.
+              </p>
+              <ul>
+                {project.testLogins.map((l) => (
+                  <li key={l.email}>
+                    <span className={styles.loginRole}>{l.role}</span>
+                    <CopyField label="Email" value={l.email} />
+                    <CopyField label="Password" value={l.password} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </Reveal>
 
